@@ -1,0 +1,12 @@
+public class task1 {
+
+    public static void main(String[] args){
+        int num1 = 30;
+        int num2 = 40;
+    }
+
+    static int subtract(int num1, int num2){
+        int result = num2 -num1;
+        return result; 
+    }
+}
